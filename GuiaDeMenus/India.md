@@ -9,3 +9,8 @@ Se caracteriza por su riqueza en sabores, aromas y colores, resultado del uso ex
 - Cardamomo: Hay dos clases, el negro y el verde. El primero es fuerte, ahumado, fresco y se utiliza en forma de semillas. El segundo es suave y dulce, es el más usado, especialmente para preparar postres, arroces, bebidas y carnes. 
 
 - Cúrcuma: Tiene un inconfundible color naranja. Cuando se combina con otras especias revela un tono almizclado. Su sabor es dulce, ligeramente picante y terroso. Es un pigmento excelente para arroces, carne de aves, sopas y verduras. 
+
+## Bebidas Recomendadas
+- El Lassi
+- Un batido de yogur que puede ser dulce o salado
+- Masala Chai
