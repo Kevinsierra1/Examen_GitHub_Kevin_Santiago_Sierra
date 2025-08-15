@@ -14,3 +14,8 @@ se caracteriza por su frescura, simplicidad y elegancia, destacando la presentac
 - té verde
 - La cerveza japonesa 
 - el vino blanco
+
+## Consejos
+- Uso de palillos
+- Terminar la comida
+- Sorbete de fideos
