@@ -12,3 +12,8 @@ La comida mexicana es reconocida mundialmente por su rica historia, diversidad d
 - aguas frescas (como horchata, jamaica, tamarindo)
 - tequila
 - mezcal
+
+## Consejos
+- explora la variedad de ingredientes frescos y locales
+- Aprende sobre los diferentes tipos de chiles
+- Prueba diferentes estilos regionales
