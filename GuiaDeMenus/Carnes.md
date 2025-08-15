@@ -12,3 +12,8 @@ Parte muscular comestible de los animales, especialmente de aquellos destinados 
 - Cerveza
 - Vino tinto
 - Cócteles
+
+## Consejos
+- elegir cortes magros
+- sazonar con hierbas y especias
+- controlar los tiempos de cocción
