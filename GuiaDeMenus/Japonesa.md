@@ -8,3 +8,9 @@ se caracteriza por su frescura, simplicidad y elegancia, destacando la presentac
 - el ramen
 - el tempura
 - el yakisoba y el okonomiyaki
+
+## Bebidas Recomendadas
+- El sake
+- té verde
+- La cerveza japonesa 
+- el vino blanco
