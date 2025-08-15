@@ -7,3 +7,8 @@ Parte muscular comestible de los animales, especialmente de aquellos destinados 
 - Carne asada
 - Carne Frita
 - Carne sudada
+
+## Bebidas Recomendadas
+- Cerveza
+- Vino tinto
+- Cócteles
