@@ -7,3 +7,8 @@ Es un plato dulce o salado que se sirve al final de una comida, aunque también 
 - el arroz con leche
 - las obleas con arequipe
 - el bocadillo veleño con queso
+
+## Bebidas Recomendadas
+- Vinos
+- Champaña
+- Café
