@@ -14,3 +14,8 @@ Se caracteriza por su riqueza en sabores, aromas y colores, resultado del uso ex
 - El Lassi
 - Un batido de yogur que puede ser dulce o salado
 - Masala Chai
+
+## Consejos
+- Evita la comida callejera sin verificar su origen
+- opta por restaurantes con buena reputación
+- consume alimentos frescos y bien cocinados
