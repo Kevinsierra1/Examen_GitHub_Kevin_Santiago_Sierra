@@ -12,3 +12,8 @@ Es un plato dulce o salado que se sirve al final de una comida, aunque también 
 - Vinos
 - Champaña
 - Café
+
+## Consejos
+- Ingredientes a temperatura ambiente
+- Comprender la receta
+- Primero lo seco y después lo húmedo
