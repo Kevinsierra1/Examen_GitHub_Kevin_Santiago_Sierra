@@ -12,3 +12,8 @@ La comida mediterránea se caracteriza por un alto consumo de vegetales, frutas,
 - Agua
 - Vino tinto
 - Zumos de frutas frescas
+
+## Consejos
+- Abundancia de Vegetales
+- Frutas como Postre
+- Granos Integrales
