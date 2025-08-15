@@ -12,3 +12,8 @@ Es aquella que excluye la carne, el pescado y las aves de corral. Se basa princi
 - AGUA DE CHÍA Y LIMÓN
 - MARGARITA DE NARANJA Y GINSENG
 - PONCHE DE HIBISCO Y JENGIBRE
+
+## Consejos
+- enfocarse en la variedad y el equilibrio nutricional
+- Asegúrate de obtener suficientes proteínas (legumbres, tofu, tempeh), hierro (espinacas, lentejas), calcio (productos lácteos o alternativas fortificadas), vitamina B12 (suplementos o alimentos fortificados) y ácidos grasos omega-3 (nueces, semillas de lino)
+- Variedad
