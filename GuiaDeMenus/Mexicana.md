@@ -7,3 +7,8 @@ La comida mexicana es reconocida mundialmente por su rica historia, diversidad d
 - los tacos
 - el pozole
 - Los chiles en nogada
+
+## Bebidas Recomendadas
+- aguas frescas (como horchata, jamaica, tamarindo)
+- tequila
+- mezcal
