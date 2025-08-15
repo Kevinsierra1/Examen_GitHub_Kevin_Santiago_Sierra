@@ -7,3 +7,8 @@ Es una gastronomía rica y diversa, conocida por su equilibrio de sabores, técn
 - el pato pekinés
 - el cerdo agridulce.
 - el pollo kung pao
+
+## Bebidas Recomendadas
+- té verde
+- té de jazmín
+- té oolong
