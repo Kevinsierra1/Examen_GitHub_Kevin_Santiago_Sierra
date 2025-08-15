@@ -7,3 +7,8 @@ Es aquella que excluye la carne, el pescado y las aves de corral. Se basa princi
 - Hamburguesa vegana de quinoa, alubias y cacahuete 
 - Tallarines con verduras y sticky tofu
 - Berenjenas asadas estilo griego 
+
+## Bebidas Recomendadas
+- AGUA DE CHÍA Y LIMÓN
+- MARGARITA DE NARANJA Y GINSENG
+- PONCHE DE HIBISCO Y JENGIBRE
